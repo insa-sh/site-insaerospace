@@ -52,7 +52,7 @@ async function fetchArticles() {
                 const diffTime = Math.abs(lastArticleDate - firstArticleDate);
                 const diffDays = diffTime / (1000 * 60 * 60 * 24);
                 if (diffDays > 365) {
-                    dateHtml = `<p class="date"><i class="fa-solid fa-clock"></i> ${firstArticleDate.toLocaleDateString('fr-FR', dateOptionsFull)} - ${lastArticleDate.toLocaleDateString('fr-FR', dateOptionsFull)}</p>`;
+                    dateHtml = `<p class="date"><i class="fa-solid fa-clock"></i> ${lastArticleDate.toLocaleDateString('fr-FR', dateOptionsFull)} - ${firstArticleDate.toLocaleDateString('fr-FR', dateOptionsFull)}</p>`;
                 } else {
                     dateHtml = `<p class="date"><i class="fa-solid fa-clock"></i> Depuis ${firstArticleDate.toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' })}</p>`;
                 }
